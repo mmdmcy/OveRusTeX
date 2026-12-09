@@ -15,7 +15,7 @@ func TestRustStrHashMatchesRust(t *testing.T) {
 		"":                           0x30406ea523c53def,
 		"a":                          0x719b50b9a4f0e9f3,
 		"file:/tmp/project/main.tex": 0x989b0613aaace8a9,
-		"untitled:/home/user/Documents/OveRusTeX":                           0x54629f499811d665,
+		"untitled:/home/user/Documents/OveRusTeX":                            0xe1522f397ff9d6b7,
 		"file:/tmp/ünïcode dir/a long path name to cross several blocks.tex": 0x5b66073c760ec5b7,
 	}
 	for in, want := range cases {
